@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+{% load static %}
+<html>
+  <head>
+    <link rel='stylesheet' href={% static '/core/style.css' %}>
+    <title>{% block title %}{% endblock title %}</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href={% static "/core/css/style.css" %} rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">   
+    <style>
+    @media (max-width: 750px) {
+      .grid-columns{
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    @media (min-width: 751px) and (max-width: 1049px)  {
+      .grid-columns{
+        grid-template-columns: 1fr 1fr 1fr ;
+      }
+    }
+      @media (min-width: 1050px) {
+      .grid-columns{
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+      }
+    }
+  </style>
+  </head>
+  <body >
+  
+  <div class="side">
+    <div class="side-icons">
+      <img class="home" src="/static/core/images/home.svg">
+      <div>
+        Home
+      </div> 
+    </div>  
+    
+    <div class="side-icons">
+      <img class="home" src="/static/core/images/explore.svg">
+    <div>
+      Explore
+      </div>
+    </div>
+    <div class="side-icons">
+      <img class="home" src="/static/core/images/subscriptions.svg">
+    <div>
+      Subscriptions
+      </div>
+    </div>
+    <div class="side-icons">
+      <img class="home" src="/static/core/images/originals.svg">
+    <div>
+        Originals 
+      </div>
+    </div>
+    <div class="side-icons">
+      <img class="home" src="/static/core/images/youtube-music.svg">
+    <div>
+        YouTube Music
+      </div>
+    </div>
+    <div class="side-icons">
+      <img class="home" src="/static/core/images/library.svg">
+    <div>
+      Library
+      </div>
+    </div>
+  </div>
+  {% block header %}{% endblock header %}
+     
+    
+        
+  
+   {% block center %}{% endblock center %}
+</body>
+  
+  
+</html>
+
+
+
+
+
+
+
+

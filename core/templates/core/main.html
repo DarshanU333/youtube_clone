@@ -1,0 +1,92 @@
+{%extends 'core/base.html'%}
+{% block title %}Youtube{% endblock title %}
+{% block header %}
+<div class="header">
+    <div class="left-section">
+      <img class="hamburger-menu" src="/static/core/images/hamburger-menu.svg">
+      <img class="youtube-logo" src="/static/core/images/youtube-logo.svg">
+    </div>
+    <div class="middle-section">
+        <input class="search-box" type="text" placeholder="Search" >
+        <button class="search-icon">
+          <img class="search" src="/static/core/images/search.svg">
+          <div class="hvr" >Search</div>
+        </button>
+      <button class="voice-search-icon">
+        <img class="voice-search" src="/static/core/images/voice-search-icon.svg">
+        <div class="hvr" >Search with your voice</div>
+      </button>
+    </div>
+    <div class="right-section">
+      <div class="upldhvr">
+        <img class="upload" src="/static/core/images/upload.svg">
+        <div class="upld">
+          Create
+        </div>
+      </div>
+        <div class="upldhvr">
+          <img class="youtube-apps" src="/static/core/images/youtube-apps.svg">
+        <div class="upld">
+          YouTube Apps
+        </div>
+        </div>
+        <div class="notify-icon">
+        <img class="notifications" src="/static/core/images/notifications.svg">
+        <div class="upld">
+        Notifications
+        </div>
+        <div class="notify">
+        3
+        </div>
+      </div>
+      <div class="upldhvr">
+        <img class="dog" src="/static/core/images/dog.jpg">
+        <div class="hvr">
+          Darshan
+        </div>
+      </div> 
+    </div>
+  </div>
+{% endblock header %}
+{% block center %}
+<div class="grid-columns">
+    {% for data in dataset.values %}
+    
+    {% comment %} {% for value in data.values %} {% endcomment %}
+    
+    <div class="first-column">
+      <a href="{{data.vidlgk}}" class="video-link">
+        <div class="preview-img">
+            <img class="img-resize" src="/static/core/images/{{data.mainimg}}">
+            <div class="time">
+              {{data.time}}
+            </div>
+        </div>
+        <div class="video-info-grid">
+          <div class="owner">
+              <img class="sml-img" src="/static/core/images/{{data.smallimg}}">
+            </div>
+          <div class="video-details">
+              <div class="title">
+                <p class="video-name">
+                  {{data.vidname}}
+                </p>
+                <p class="ownername">
+                  {{data.ownname}}
+                </p>
+                <p class="discription">
+                  {{data.disc}}
+                </p> 
+              </div>
+            </div> 
+        </div>
+      </a>
+    </div>
+    {% comment %} {% endfor %} {% endcomment %}
+    {% endfor %}
+    
+    
+    </div>
+  </div>       
+{% endblock center %}
+  
